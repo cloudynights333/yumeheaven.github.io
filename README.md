@@ -1,7 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>yumeheaven</title>
 <style>
     header {
         text-align: center;
@@ -37,4 +33,3 @@
 </section>
 
 </body>
-</html>
